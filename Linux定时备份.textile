@@ -30,3 +30,6 @@ cd $srcdir
 # 加入这两行即可 (请注意你的文件目录！不要照抄呦！)
 30 3 * * 0 root /backup/backupwk.sh
 30 2 * * * root /backup/backupday.sh
+
+每个星期日的 3:30 
+每天的 2:30 进行备份
